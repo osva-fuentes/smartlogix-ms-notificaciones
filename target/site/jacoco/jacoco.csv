@@ -1,0 +1,5 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+prueba,com.proyectofullstack.notificaciones.Event,NotificacionListener,15,0,0,0,5,0,3,0,3,0
+prueba,com.proyectofullstack.notificaciones.Event,NotificacionEvent,0,10,0,0,0,4,0,1,0,1
+prueba,com.proyectofullstack.notificaciones,NotificacionesApplication,8,0,0,0,3,0,2,0,2,0
+prueba,com.proyectofullstack.notificaciones.Controller,NotificacionController,21,0,0,0,6,0,3,0,3,0
